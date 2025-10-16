@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Profissional - Yannick Carlos Bento</title>
+
+  <!-- Fontes e Ícones -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/4b9b69a3b1.js" crossorigin="anonymous"></script>
+
+  <!-- Estilo -->
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Roboto', sans-serif; }
+    body { background:#111; color:#eee; line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .container { max-width:1100px; margin:0 auto; padding:40px 20px; }
+
+    /* Header e Navegação */
+    header { text-align:center; padding:40px 20px; background:linear-gradient(180deg,#0f0f0f,#1f1f1f); }
+    header img { width:160px; height:160px; border-radius:50%; border:3px solid #ff7a1a; transition:transform .3s; }
+    header img:hover { transform:scale(1.05); }
+    header h1 { font-size:2.6rem; margin-top:10px; }
+    header p.lead { color:#ccc; margin-top:8px; }
+
+    nav { display:flex; justify-content:center; flex-wrap:wrap; gap:16px; background:#0b0b0b; padding:12px; position:sticky; top:0; z-index:1000; }
+    nav a { padding:8px 12px; border-radius:6px; transition:background .2s, color .2s; }
+    nav a:hover { background:#ff7a1a; color:#111; }
+
+    /* Estrutura */
+    section { padding:50px 0; border-bottom:1px solid rgba(255,255,255,0.05); }
+    section h2 { font-size:1.9rem; border-bottom:3px solid #ff7a1a; display:inline-block; padding-bottom:6px; margin-bottom:18px; }
+
+    .grid { display:grid; gap:18px; }
+    .grid.cols-2 { grid-template-columns:repeat(2,1fr); }
+    .grid.cols-3 { grid-template-columns:repeat(3,1fr); }
+    .card { background:#161616; border:1px solid #272727; padding:18px; border-radius:10px; box-shadow:0 6px 20px rgba(0,0,0,0.35); }
+    .muted { color:#bdbdbd; }
+    .highlight { color:#ff7a1a; }
+
+    /* Habilidades */
+    .skill { margin-bottom:12px; }
+    .label { display:flex; justify-content:space-between; font-size:.95rem; margin-bottom:6px; }
+    .bar { background:#2a2a2a; height:10px; border-radius:8px; overflow:hidden; }
+    .bar span { display:block; height:100%; background:linear-gradient(90deg,#ff9900,#ff7a1a); border-radius:8px; }
+
+    /* Contacto */
+    .contact-grid { display:grid; grid-template-columns:1fr 380px; gap:20px; }
+    form { display:flex; flex-direction:column; gap:10px; }
+    input, textarea { background:#0f0f0f; border:1px solid #232323; color:#eee; padding:12px; border-radius:8px; width:100%; }
+    textarea { min-height:130px; resize:vertical; }
+    button.cta { background:#ff7a1a; color:#111; border:none; padding:12px; border-radius:8px; font-weight:700; cursor:pointer; }
+    button.cta:hover { transform:translateY(-2px); box-shadow:0 4px 15px rgba(255,122,26,0.2); }
+
+    /* Ícones sociais */
+    .social-row a { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:50%; background:#161616; border:1px solid #272727; margin-right:8px; transition:transform .2s, background .2s; font-size:1.3rem; }
+    .social-row a:hover { background:#ff7a1a; color:#111; transform:scale(1.1); }
+
+    /* Footer */
+    footer { text-align:center; background:#080808; color:#bdbdbd; padding:20px; }
+    footer .top-link { color:#ff7a1a; display:inline-block; margin-bottom:10px; }
+
+    /* Responsivo */
+    @media(max-width:900px){
+      .grid.cols-2, .grid.cols-3 { grid-template-columns:1fr; }
+      .contact-grid { grid-template-columns:1fr; }
+      nav { flex-direction:column; align-items:center; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navegação -->
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#formacao">Formação</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Cabeçalho -->
+  <header class="container" id="top">
+    <img src="minha-foto.jpg.jpeg" alt="Foto - Yannick Carlos Bento">
+    <h1>Yannick Carlos Bento</h1>
+    <p class="lead">
+      Técnico de Suporte Informático e formado em Eletricidade Industrial. Foco em manutenção de hardware, redes locais e desenvolvimento de soluções práticas — procurando oportunidades para aplicar conhecimentos técnicos em projectos reais.
+    </p>
+    <div style="margin-top:18px;">
+      <a href="/cv.pdf" download class="cta">Download do CV (PDF)</a>
+    </div>
+  </header>
+
+  <!-- Conteúdo -->
+  <main class="container">
+
+    <!-- Sobre -->
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <p class="muted">
+        Sou estudante do curso de Técnico de Suporte Informático no ITC e formei-me em Eletricidade Industrial. Tenho paixão por tecnologia, gosto de resolver problemas práticos e trabalhar em equipa. Busco estágio ou oportunidades que me permitam consolidar competências em redes, manutenção de sistemas e desenvolvimento de pequenas aplicações para automatizar tarefas.
+      </p>
+    </section>
+
+    <!-- Experiência -->
+    <section id="experiencia">
+      <h2>Experiência Profissional</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Projectos Académicos e Práticos</h3>
+          <div class="job">
+            <div class="meta">Instalação Elétrica Residencial — Projeto Integrado (CV4) • 2025</div>
+            <p>Planeamento e execução de uma instalação elétrica residencial básica: dimensionamento de circuitos, identificação de cargas e montagem prática.</p>
+          </div>
+          <div class="job">
+            <div class="meta">Laboratório de Informática — Manutenção (ITC) • 2024–2025</div>
+            <p>Assistência na manutenção de computadores, formatação de estações e configuração de rede local.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Outros Trabalhos</h3>
+          <div class="job">
+            <div class="meta">Suporte Informático (Freelance)</div>
+            <p>Atendimento a pequenos clientes para formatação, remoção de vírus e configuração de redes domésticas.</p>
+          </div>
+          <div class="job">
+            <div class="meta">Instalações Elétricas (Prático)</div>
+            <p>Trabalhos práticos em instalações residenciais: cabeamento, ligação de quadros e verificação de continuidade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Competências Técnicas</h3>
+          <div class="skill"><div class="label"><span>Montagem & Manutenção de PCs</span><span>85%</span></div><div class="bar"><span style="width:85%"></span></div></div>
+          <div class="skill"><div class="label"><span>Redes LAN</span><span>78%</span></div><div class="bar"><span style="width:78%"></span></div></div>
+          <div class="skill"><div class="label"><span>HTML / CSS / JS Básico</span><span>70%</span></div><div class="bar"><span style="width:70%"></span></div></div>
+          <div class="skill"><div class="label"><span>Python</span><span>60%</span></div><div class="bar"><span style="width:60%"></span></div></div>
+        </div>
+
+        <div class="card">
+          <h3>Competências Interpessoais</h3>
+          <ul>
+            <li>Comunicação e Trabalho em Equipa</li>
+            <li>Resolução de Problemas</li>
+            <li>Organização e Cumprimento de Prazos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="grid cols-3">
+        <div class="card"><h3>Instalação Elétrica Residencial</h3><p>Planeamento e execução de circuitos elétricos residenciais.</p></div>
+        <div class="card"><h3>Script de Backup</h3><p>Script em Python para automatizar cópias de segurança locais.</p></div>
+        <div class="card"><h3>Rede LAN — Miramar</h3><p>Implementação de uma rede local com topologia em estrela.</p></div>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao">
+      <h2>Educação & Certificações</h2>
+      <div class="grid cols-2">
+        <div class="card"><h3>Eletricidade Industrial</h3><p>Curso concluído com foco em instalações e manutenção elétrica.</p></div>
+        <div class="card"><h3>Técnico de Suporte Informático — ITC</h3><p>Formação em redes, manutenção e programação básica.</p></div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+      <h2>Serviços</h2>
+      <div class="grid cols-3">
+        <div class="card"><h3>Suporte Informático</h3><p>Formatação, manutenção e configuração de sistemas.</p></div>
+        <div class="card"><h3>Instalações Elétricas</h3><p>Execução de projetos residenciais e industriais.</p></div>
+        <div class="card"><h3>Redes LAN</h3><p>Planeamento e configuração de redes locais.</p></div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <form action="https://formsubmit.co/yannickbento63@gmail.com" method="POST" id="contactForm">
+            <input type="hidden" name="_subject" value="Nova mensagem do portefólio - Yannick">
+            <input type="hidden" name="_captcha" value="false">
+            <label>Nome</label>
+            <input type="text" name="name" placeholder="Seu nome" required>
+            <label>Email</label>
+            <input type="email" name="email" placeholder="seu@email.com" required>
+            <label>Mensagem</label>
+            <textarea name="message" placeholder="Escreva a sua mensagem..." required></textarea>
+            <button type="submit" class="cta">Enviar</button>
+            <p id="msg" class="muted" style="margin-top:8px;"></p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Contactos</h3>
+          <p>Telefone: <a href="tel:+258852838615" class="highlight">+258 85 283 8615</a></p>
+          <p>Email: <a href="mailto:yannickbento63@gmail.com" class="highlight">yannickbento63@gmail.com</a></p>
+          <h4>Redes Sociais</h4>
+          <div class="social-row">
+            <a href="https://www.instagram.com/yannick_bnt_?igsh=azA3bDhjcnFhcXpo&utm_source=qr/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/yzn.betxz?mibextid=wwXIfr&mibextid=wwXIfr/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <a href="#top" class="top-link">↑ Voltar ao topo</a>
+    <p>© <span id="anoAtual"></span> Yannick Carlos Bento. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    document.getElementById('anoAtual').textContent = new Date().getFullYear();
+
+    // Mensagem automática após envio
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+      const msg = document.getElementById('msg');
+      msg.textContent = "✅ Mensagem enviada com sucesso! Obrigado pelo contacto.";
+      msg.style.color = "#00ff66";
+      setTimeout(() => { msg.textContent = ""; }, 8000);
+    });
+  </script>
+</body>
+</html>
